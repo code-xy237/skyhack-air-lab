@@ -1,0 +1,4 @@
+Notes internes (a ne pas publier) :
+- Environnement de dev : backend sur le port 4000, SQLite locale (backend/db/skyhack.db)
+- Compte admin de secours cree par le script de seed, a changer avant toute mise en prod
+- Penser a activer le rate limiting sur /admin-portal/login un jour

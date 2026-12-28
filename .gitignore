@@ -1,0 +1,7 @@
+node_modules/
+backend/db/skyhack.db
+backend/db/skyhack.db-shm
+backend/db/skyhack.db-wal
+backend/generated_tickets/
+frontend/dist/
+.env

@@ -1,0 +1,7 @@
+SkyHack Air - Conditions generales de transport (extrait de demo)
+
+1. L'enregistrement ferme 45 minutes avant le depart.
+2. Un bagage en soute de 23kg est inclus par passager.
+3. Les billets sont non remboursables sauf cas de force majeure.
+
+(Ceci est un fichier de demonstration pour le lab de securite SkyHack.)
